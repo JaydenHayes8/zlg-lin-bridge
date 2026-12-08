@@ -1,0 +1,26 @@
+# --- 厂商 SDK / 上位机 / 驱动安装包：体积大且有版权，不随仓库分发 ---
+docs/cpp/
+docs/csharp/
+docs/labview/
+docs/python/
+docs/manuals/
+docs/zcanpro_manual/
+vendor/
+tools/com0com-signed/
+
+# --- 构建与运行产物 ---
+dist/
+__pycache__/
+*.py[cod]
+*.log
+bridge/notes/*.log
+bridge/notes/probe_frames.json
+
+# --- 本机配置（含绝对路径） ---
+bridge/bridge_config.json
+
+# --- 编辑器 / 系统 ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

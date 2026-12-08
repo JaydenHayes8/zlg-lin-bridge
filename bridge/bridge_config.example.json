@@ -1,0 +1,20 @@
+{
+  "sdk_dir": "",
+  "serial_port": "",
+  "serial_baud": 115200,
+  "zlg_device_type": 41,
+  "zlg_device_index": 0,
+  "zlg_channel": -2,
+  "lin_baud": 19200,
+  "master": false,
+  "checksum": 2,
+  "tx_pid_mode": "full",
+  "echo_tx_frames": false,
+  "log_raw": false,
+  "trace_path": "",
+  "save_path": "",
+  "vport_auto": true,
+  "vport_keep": false,
+  "vport_base": 40,
+  "language": "zh"
+}
